@@ -1,0 +1,20 @@
+
+Hey, I’m Daksh,
+A student developer driven by curiosity in science, math, and computer engineering.
+
+This portfolio showcases my journey, projects, and the way I think while building things.
+
+---
+
+## Tech Stack that i used for this website.
+- HTML  
+- CSS  
+- JavaScript  
+
+---
+
+## What You’ll Find Here
+- Proof of my work and skills. (this website)
+- My story & journey
+
+I have avoided the use of AI content in this website. But i have used a blue wallpaper as a placeholder for where I didn't know what to put, im not sure if its AI-generated. I will update this portfolio project as I grow older and make a section on the coding languages I know and add my resume when im gonna get placed. currently, it's going to be new year and i have a train to catch in 4 hours. Im publishing this in a rush, right before new year to achieve my yearly goal!
